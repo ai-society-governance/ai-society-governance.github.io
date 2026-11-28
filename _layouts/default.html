@@ -32,6 +32,11 @@
     Overview
   </a>
 
+  <a href="{{ '/speakers/' | relative_url }}"
+     {% if page.url == "/speakers/" %}class="active"{% endif %}>
+    Speakers
+  </a>
+
   <a href="{{ '/program/' | relative_url }}"
      {% if page.url == "/program/" %}class="active"{% endif %}>
     Program
