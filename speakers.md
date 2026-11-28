@@ -10,23 +10,6 @@ permalink: /speakers/
 
 <div class="speakers-grid">
   
-<div class="speaker">
-
-<img src="{{ '/assets/images/salome-do.jpg' | relative_url }}"
-     alt="Salomé Do">
-     
-  <div class="speaker-info">
-    <h3>
-  <a href="https://sally14.github.io/">Salomé Do</a></h3>
-    <p class="speaker-affiliation">Médialab, Sciences Po</p>
-
-    <details class="speaker-bio">
-      <summary>Bio</summary>
-      <p>tba 
-      </p>
-    </details>
-  </div>
-
 </div>
 <div class="speaker">
 
@@ -45,6 +28,24 @@ Beatriz is a law and technology scholar, with a focus on the governance of data 
       </p>
     </details>
   </div>
+
+<div class="speaker">
+
+<img src="{{ '/assets/images/salome-do.jpg' | relative_url }}"
+     alt="Salomé Do">
+     
+  <div class="speaker-info">
+    <h3>
+  <a href="https://sally14.github.io/">Salomé Do</a></h3>
+    <p class="speaker-affiliation">Médialab, Sciences Po</p>
+
+    <details class="speaker-bio">
+      <summary>Bio</summary>
+      <p>tba 
+      </p>
+    </details>
+  </div>
+
 
 </div>
 
