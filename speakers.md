@@ -285,25 +285,6 @@ Eduard received his Ph.D. in Economics from Harvard University in 2017 and subse
 
 <div class="speaker">
 
-  <img src="{{ '/assets/images/kristina-irion.jpeg' | relative_url }}"
-       alt="Kristina Irion">
-
-  <div class="speaker-info">
-    <h3><a href="https://www.ivir.nl/profile/irion/">Kristina Irion</a></h3>
-    <p class="speaker-affiliation">IViR, University of Amsterdam</p>
-
-    <details class="speaker-bio">
-      <summary>Bio</summary>
-      <p> tba
-      </p>
-    </details>
-  </div>
-
-</div>
-
-
-<div class="speaker">
-
   <img src="{{ '/assets/images/yann-calvo.jpeg' | relative_url }}"
        alt="Yann Calvó López">
 
@@ -314,6 +295,24 @@ Eduard received his Ph.D. in Economics from Harvard University in 2017 and subse
     <details class="speaker-bio">
       <summary>Bio</summary>
       <p> Yann Calvó López is a co-founder and CEO of Refine Technologies, Inc., an applied AI company he co-founded with Benjamin Golub. The company is developing Refine, an AI system specialized in detecting substantive errors: flaws in reasoning, mathematical errors, internal inconsistencies, and conclusions that cannot be supported by the data. Refine is used by researchers at more than 1,000 institutions, including Harvard, MIT, Stanford, and more than 20 central banks. A former Fulbright scholar, he holds a master’s degree in Computational Science and Engineering from Harvard and a bachelor’s degree in economics from UCL.
+      </p>
+    </details>
+  </div>
+
+</div>
+
+<div class="speaker">
+
+  <img src="{{ '/assets/images/kristina-irion.jpeg' | relative_url }}"
+       alt="Kristina Irion">
+
+  <div class="speaker-info">
+    <h3><a href="https://www.ivir.nl/profile/irion/">Kristina Irion</a></h3>
+    <p class="speaker-affiliation">IViR, University of Amsterdam</p>
+
+    <details class="speaker-bio">
+      <summary>Bio</summary>
+      <p> tba
       </p>
     </details>
   </div>
