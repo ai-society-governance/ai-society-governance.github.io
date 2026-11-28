@@ -10,7 +10,6 @@ permalink: /speakers/
 
 <div class="speakers-grid">
   
-</div>
 <div class="speaker">
 
 <img src="{{ '/assets/images/beatriz-arcila.jpg' | relative_url }}"
@@ -27,6 +26,7 @@ permalink: /speakers/
 Beatriz is a law and technology scholar, with a focus on the governance of data and artificial intelligence, and digital surveillance. She is an Assistant Professor of Law at Sciences Po Law School and a Faculty Associate at the Berkman Klein Center for Internet and Society at Harvard University. She holds an LLM and a doctorate from Harvard Law School where she defended a dissertation on the governance of smart cities, urban platforms and the data they collect. 
       </p>
     </details>
+  </div>
   </div>
 
 <div class="speaker">
