@@ -304,7 +304,7 @@ Eduard received his Ph.D. in Economics from Harvard University in 2017 and subse
 
 <div class="speaker">
 
-  <img src="{{ '/assets/images/kristina-irion.jpg' | relative_url }}"
+  <img src="{{ '/assets/images/kristina-irion.jpeg' | relative_url }}"
        alt="Kristina Irion">
 
   <div class="speaker-info">
