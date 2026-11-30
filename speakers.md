@@ -304,7 +304,7 @@ Eduard received his Ph.D. in Economics from Harvard University in 2017 and subse
 
 <div class="speaker">
 
-  <img src="{{ '/assets/images/kristina-irion.jpeg' | relative_url }}"
+  <img src="{{ '/assets/images/kristina-irion.jpg' | relative_url }}"
        alt="Kristina Irion">
 
   <div class="speaker-info">
@@ -313,7 +313,7 @@ Eduard received his Ph.D. in Economics from Harvard University in 2017 and subse
 
     <details class="speaker-bio">
       <summary>Bio</summary>
-      <p> tba
+      <p> Kristina Irion is Associate Professor at the Institute for Information Law (IViR) at the University of Amsterdam. In her research Dr. Irion focuses on EU digital and data law in relation to the governance of transnational digital technologies and data flows. She is the PI of the Artificial Secrecy project funded by the Dutch Research Council and she spearheads research into the environmental, social and democratic sustainability of digital infrastructures. She frequently provides expertise to EU institutions, the Council of Europe, the OECD, national governments as well as civil society organizations.
       </p>
     </details>
   </div>
