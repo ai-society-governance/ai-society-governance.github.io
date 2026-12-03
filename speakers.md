@@ -119,7 +119,7 @@ Beatriz is a law and technology scholar, with a focus on the governance of data 
 
 <div class="speaker">
 
-<img src="{{ '/assets/images/richard-rogers.jpeg' | relative_url }}"
+<img src="{{ '/assets/images/richard-rogers.jpg' | relative_url }}"
      alt="Richard Rogers">
      
   <div class="speaker-info">
