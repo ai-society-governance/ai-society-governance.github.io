@@ -119,7 +119,7 @@ Beatriz is a law and technology scholar, with a focus on the governance of data 
 
 <div class="speaker">
 
-<img src="{{ '/assets/images/richard-rogers.jpg' | relative_url }}"
+<img src="{{ '/assets/images/richard-rogers.jpeg' | relative_url }}"
      alt="Richard Rogers">
      
   <div class="speaker-info">
@@ -129,7 +129,7 @@ Beatriz is a law and technology scholar, with a focus on the governance of data 
 
     <details class="speaker-bio">
       <summary>Bio</summary>
-      <p>tba 
+      <p>Richard Rogers is Professor of New Media & Digital Culture, Media Studies and Director of the Digital Methods Initiative, Humanities Labs, University of Amsterdam. He is author of Doing Digital Methods (Sage, 2024), co-author of Digital Methods: A Short Introduction (Polity, 2025) and editor of Content Moderation across Social Media Platforms (Routledge, 2026). His current project is entitled, Chatbots for Internet Research: A Critical Reflection.
       </p>
     </details>
   </div>
