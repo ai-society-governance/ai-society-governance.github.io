@@ -6,4 +6,4 @@ permalink: /program/
 
 # Program
 
-The program will be announced by December 1st.
+The programme will be available shortly.
