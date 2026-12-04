@@ -209,7 +209,7 @@ Eduard received his Ph.D. in Economics from Harvard University in 2017 and subse
 
     <details class="speaker-bio">
       <summary>Bio</summary>
-      <p>tba 
+      <p>Marissa Willcox is a digital ethnographer and feminist theorist.  She is an Assistant Professor in Media and Communication at the University of Leeds. Her research investigates how AI and digital media shapes young people's experience and expression of gender and sexuality. Marissa's scholarship can be found in peer-reviewed journals, such as Feminist Media Studies, Social Science, and Frontiers in Communication, as well as in books published by Palgrave Macmillan and Edinburgh University Press. Her current project is a monograph titled Becoming Instagram Bodies (NYU press 2028).
       </p>
     </details>
   </div>
