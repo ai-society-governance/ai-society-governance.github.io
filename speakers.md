@@ -144,7 +144,7 @@ Beatriz is a law and technology scholar, with a focus on the governance of data 
 
   <div class="speaker-info">
     <h3> <a href="https://www.eduardtalamas.com/">Eduard Talamàs</a></h3>
-    <p class="speaker-affiliation">IESE</p>
+    <p class="speaker-affiliation">IESE Business School</p>
 
     <details class="speaker-bio">
       <summary>Bio</summary>
