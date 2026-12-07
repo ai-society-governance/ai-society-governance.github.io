@@ -136,7 +136,7 @@ permalink: /program/
 
   <section class="program-session" id="panel-discussion">
     <h3>Panel discussion — AI governance in practice</h3>
-    <p class="session-meta">14:00 – 15:30 · Moderator: Juliette Sénéchal</p>
+    <p class="session-meta">14:00 – 15:30 · Moderator: Juliette Sénéchal (Unviersity of Lille & Inria)</p>
 
   <div class="program-talk">
       <p class="talk-speaker">Noé Beserman <span class="talk-affiliation">(Arcom)</span></p>
