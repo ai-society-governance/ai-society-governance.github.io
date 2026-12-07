@@ -474,10 +474,29 @@ main a.primary-link:hover {
 /* Detailed program */
 
 .program-details {
-  margin: 2rem 0 3rem;
+  margin: 0.5rem 0 2rem;
 }
 
+.program-session:first-child {
+  padding-top: 0.3rem;
+}
+
+/* .program-details {
+  margin: 2rem 0 3rem;
+}*/
+
+
 .program-session {
+  padding: 1.2rem 0;
+  border-bottom: 1px solid #e8e8e8;
+  scroll-margin-top: 100px;
+}
+
+.program-talk:last-child {
+  margin-bottom: 0;
+}
+
+/*.program-session {
   padding: 1.5rem 0;
   border-bottom: 1px solid #e8e8e8;
   scroll-margin-top: 100px;
@@ -485,7 +504,7 @@ main a.primary-link:hover {
 
 .program-session:last-child {
   border-bottom: none;
-}
+}*/
 
 .program-session h3 {
   color: var(--accent);
