@@ -9,19 +9,21 @@ permalink: /program/
 <!-- The programme will be available shortly. -->
 
 
-## Day 1 – Thursday 21 January 2027
+## Day 1 — Thursday 21 January 2027
 
-| Time          | Activity                             |
-| ------------- | ------------------------------------ |
-| 09:00 – 09:30 | ☕ Welcome coffee                     |
-| 09:30 – 09:40 | Opening remarks                      |
-| 09:40 – 11:20 | **Session 1 (Part 1): AI x Markets** |
-| 11:20 – 11:50 | ☕ Coffee break                       |
-| 11:50 – 12:40 | **Session 1 (Part 2): AI x Markets** |
-| 12:40 – 14:00 | 🍽️ Lunch & poster session           |
-| 14:00 – 15:40 | **Session 2: AI x Liability**        |
-| 15:40 – 16:10 | ☕ Coffee break                       |
-| 16:10 – 17:40 | **Session 3: AI x Safety**           |
+| Time | Activity |
+| :--- | :--- |
+| 09:00 – 09:30 | Welcome coffee |
+| 09:30 – 09:40 | Opening remarks |
+| 09:40 – 11:20 | **Session 1 (Part 1): AI × Markets** |
+| 11:20 – 11:50 | Coffee break |
+| 11:50 – 12:40 | **Session 1 (Part 2): AI × Markets** |
+| 12:40 – 14:00 | Lunch & poster session |
+| 14:00 – 15:40 | **Session 2: AI × Liability** |
+| 15:40 – 16:10 | Coffee break |
+| 16:10 – 17:40 | **Session 3: AI × Safety** |
+{: .program-table}
+
 
 ### Session 1 (Part 1): AI x Markets
 
