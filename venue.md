@@ -15,7 +15,7 @@ Room 4, 1st floor
 
 <img class="venue-map" PlanSalle4enR.jpg
      src="/assets/images/PlanSalle4enR.jpg"
-     alt="Map showing Room 6 at Université Paris 1 Panthéon-Sorbonne">
+     alt="Map showing Room 4">
 
 <!-- <img class="venue-map"
      src="/assets/images/pantheon-room-6-map.png"
