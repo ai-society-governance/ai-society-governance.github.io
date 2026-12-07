@@ -36,12 +36,12 @@ permalink: /program/
     <p class="session-meta">09:40 – 11:20 · Chair: Stefano Bosi</p>
 
     <div class="program-talk">
-      <p class="talk-speaker">Juana Torres-Cierpe</p>
+      <p class="talk-speaker">Juana Torres-Cierpe <span class="talk-affiliation">(Inria)</span></p>
       <p class="talk-title">When activity (le travail réel) becomes the starting point for analysing the introduction of AI into the workplace</p>
     </div>
 
     <div class="program-talk">
-      <p class="talk-speaker">Eduard Talamàs</p>
+      <p class="talk-speaker">Eduard Talamàs <span class="talk-affiliation">(IESE Business School)</span></p>
       <p class="talk-title">The Turing Valley: How AI Capabilities Shape Labor Income</p>
     </div>
   </section>
@@ -51,7 +51,7 @@ permalink: /program/
     <p class="session-meta">11:50 – 12:40 · Chair: Stefano Bosi</p>
 
     <div class="program-talk">
-      <p class="talk-speaker">Patrick Wu</p>
+      <p class="talk-speaker">Patrick Wu <span class="talk-affiliation">(American University)</span></p>
       <p class="talk-title">Algorithmic Collusion by LLM Agents: Extracting Pricing Policies and Price Representations</p>
     </div>
   </section>
@@ -61,12 +61,12 @@ permalink: /program/
     <p class="session-meta">14:00 – 15:40 · Chair: Olivier Bos</p>
 
     <div class="program-talk">
-      <p class="talk-speaker">Beatriz Botero Arcila</p>
+      <p class="talk-speaker">Beatriz Botero Arcila <span class="talk-affiliation">(Sciences Po)</span></p>
       <p class="talk-title">Taking complexity seriously: the challenge for AI liability</p>
     </div>
 
     <div class="program-talk">
-      <p class="talk-speaker">Jason Hartline</p>
+      <p class="talk-speaker">Jason Hartline <span class="talk-affiliation">(Northwestern University)</span></p>
       <p class="talk-title">AI Suppression: E-Discovery Software and Brady</p>
     </div>
   </section>
@@ -76,12 +76,12 @@ permalink: /program/
     <p class="session-meta">16:10 – 17:40 · Chair: Shaden Shabayek</p>
 
     <div class="program-talk">
-      <p class="talk-speaker">Salomé Do</p>
+      <p class="talk-speaker">Salomé Do <span class="talk-affiliation">(Médialab & Sciences Po)</span></p>
       <p class="talk-title">TBA</p>
     </div>
 
     <div class="program-talk">
-      <p class="talk-speaker">Philine Widmer</p>
+      <p class="talk-speaker">Philine Widmer <span class="talk-affiliation">(AUniDistance Suisse)</span></p>
       <p class="talk-title">Political Cycles in AI Safety Research</p>
     </div>
   </section>
@@ -114,13 +114,13 @@ permalink: /program/
     <p class="session-meta">09:30 – 11:10 · Chair: Thomas Renault</p>
 
     <div class="program-talk">
-      <p class="talk-speaker">Tianyi Lin</p>
+      <p class="talk-speaker">Tianyi Lin <span class="talk-affiliation">(Columbia University)</span></p>
       <p class="talk-title">How AI Aggregation Affects Knowledge</p>
     </div>
 
     <div class="program-talk">
-      <p class="talk-speaker">Daniel Karell</p>
-      <p class="talk-title">Homogenization or Fragmentation? Social Structure and AI’s Influence on Political Discourse</p>
+      <p class="talk-speaker">Daniel Karell <span class="talk-affiliation">(Yale University)</span></p>
+      <p class="talk-title">Homogenization or Fragmentation? Social Structure and AI's Influence on Political Discourse</p>
     </div>
   </section>
 
@@ -129,14 +129,14 @@ permalink: /program/
     <p class="session-meta">11:40 – 12:30 · Chair: Thomas Renault</p>
 
     <div class="program-talk">
-      <p class="talk-speaker">Marissa Willcox &amp; Richard Rogers</p>
+      <p class="talk-speaker">Marissa Willcox <span class="talk-affiliation">(University of Leeds)</span> &amp; Richard Rogers <span class="talk-affiliation">(University of Amsterdam)</span></p>
       <p class="talk-title">From Fact Checking to Content Moderation: Inside a Newsroom Faced with Generative AI</p>
     </div>
   </section>
 
   <section class="program-session" id="panel-discussion">
     <h3>Panel discussion — AI governance in practice</h3>
-    <p class="session-meta">14:00 – 15:30 · Moderator: Juliette Sénéchal (Unviersity of Lille & Inria)</p>
+    <p class="session-meta">14:00 – 15:30 · Moderator: Juliette Sénéchal (University of Lille & Inria)</p>
 
   <div class="program-talk">
       <p class="talk-speaker">Noé Beserman <span class="talk-affiliation">(Arcom)</span></p>
