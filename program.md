@@ -81,7 +81,7 @@ permalink: /program/
     </div>
 
     <div class="program-talk">
-      <p class="talk-speaker">Philine Widmer <span class="talk-affiliation">(AUniDistance Suisse)</span></p>
+      <p class="talk-speaker">Philine Widmer <span class="talk-affiliation">(UniDistance Suisse)</span></p>
       <p class="talk-title">Political Cycles in AI Safety Research</p>
     </div>
   </section>
