@@ -102,7 +102,7 @@ permalink: /program/
 | 12:30 – 14:00 | Lunch & poster session |
 | 14:00 – 15:30 | **[Panel discussion](#panel-discussion)** |
 | 15:30 – 16:00 | Coffee break |
-| 16:00 – 17:00 | **Concluding discussion** |
+| 16:00 – 17:00 | **Restitution** |
 {: .program-table}
 
 ### Detailed program
