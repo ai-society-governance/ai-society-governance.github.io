@@ -11,7 +11,11 @@ The workshop will take place at:
 **Université Paris 1 Panthéon-Sorbonne**  
 12 Place du Panthéon  
 75005 Paris, France     
-Room 6, 2nd floor
+Room 4, 1st floor
+
+<img class="venue-map" PlanSalle4enR.jpg
+     src="/assets/images/PlanSalle4enR.jpg"
+     alt="Map showing Room 6 at Université Paris 1 Panthéon-Sorbonne">
 
 <!-- <img class="venue-map"
      src="/assets/images/pantheon-room-6-map.png"
