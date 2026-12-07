@@ -18,9 +18,9 @@ permalink: /program/
 | :--- | :--- |
 | 09:00 – 09:30 | Welcome coffee |
 | 09:30 – 09:40 | Opening remarks |
-| 09:40 – 11:20 | **[Session 1 (Part I): AI × Markets](#session-1a)** |
+| 09:40 – 11:20 | **[Session 1: AI × Markets (Part I)](#session-1a)** |
 | 11:20 – 11:50 | Coffee break |
-| 11:50 – 12:40 | **[Session 1 (Part II): AI × Markets](#session-1b)** |
+| 11:50 – 12:40 | **[Session 1: AI × Markets (Part II)](#session-1b)** |
 | 12:40 – 14:00 | Lunch & poster session |
 | 14:00 – 15:40 | **[Session 2: AI × Liability](#session-2)** |
 | 15:40 – 16:10 | Coffee break |
@@ -32,7 +32,7 @@ permalink: /program/
 <div class="program-details">
 
   <section class="program-session" id="session-1a">
-    <h3>Session 1 (Part I): AI × Markets</h3>
+    <h3>Session 1: AI × Markets (Part I)</h3>
     <p class="session-meta">09:40 – 11:20 · Chair: Stefano Bosi</p>
 
     <div class="program-talk">
@@ -47,7 +47,7 @@ permalink: /program/
   </section>
 
   <section class="program-session" id="session-1b">
-    <h3>Session 1 (Part II): AI × Markets</h3>
+    <h3>Session 1: AI × Markets (Part II)</h3>
     <p class="session-meta">11:50 – 12:40 · Chair: Stefano Bosi</p>
 
     <div class="program-talk">
@@ -96,9 +96,9 @@ permalink: /program/
 | Time | Activity |
 | :--- | :--- |
 | 09:00 – 09:30 | Welcome coffee |
-| 09:30 – 11:10 | **[Session 4 (Part I): AI × Opinions](#session-4a)** |
+| 09:30 – 11:10 | **[Session 4: AI × Opinions (Part I)](#session-4a)** |
 | 11:10 – 11:40 | Coffee break |
-| 11:40 – 12:30 | **[Session 4 (Part II): AI × Opinions](#session-4b)** |
+| 11:40 – 12:30 | **[Session 4: AI × Opinions (Part II)](#session-4b)** |
 | 12:30 – 14:00 | Lunch & poster session |
 | 14:00 – 15:30 | **[Panel discussion](#panel-discussion)** |
 | 15:30 – 16:00 | Coffee break |
@@ -110,7 +110,7 @@ permalink: /program/
 <div class="program-details">
 
   <section class="program-session" id="session-4a">
-    <h3>Session 4 (Part I): AI × Opinions</h3>
+    <h3>Session 4: AI × Opinions (Part I)</h3>
     <p class="session-meta">09:30 – 11:10 · Chair: Thomas Renault</p>
 
     <div class="program-talk">
@@ -125,7 +125,7 @@ permalink: /program/
   </section>
 
   <section class="program-session" id="session-4b">
-    <h3>Session 4 (Part II): AI × Opinions</h3>
+    <h3>Session 4: AI × Opinions (Part II)</h3>
     <p class="session-meta">11:40 – 12:30 · Chair: Thomas Renault</p>
 
     <div class="program-talk">
