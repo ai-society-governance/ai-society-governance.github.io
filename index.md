@@ -39,7 +39,7 @@ Participation is free, but registration is required. If you would like to attend
 
 ## Poster session 
 
-A poster session will be held during the lunch break. If you would like to present a poster, please <a class="primary-link" href="https://tally.so/r/7R68x9" target="_blank" rel="noopener">submit your proposal</a> by **December 20, 2026**. Selection decisions will be communicated shortly thereafter.
+A poster session will be held during the lunch break. If you would like to present a poster, please <a class="primary-link" href="https://tally.so/r/7R68x9" target="_blank" rel="noopener">submit your proposal</a> by **December 31, 2026**. Selection decisions will be communicated shortly thereafter.
 <!-- A poster session will be held during the lunch break. If you would like to present a poster, please <a class="primary-link" href="mailto:mail">ai-sg@univ-evry.fr</a> us a title and short abstract by November 30, 2026. Selection decisions will be communicated shortly thereafter. -->
 
 ## Organizers
