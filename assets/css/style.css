@@ -405,3 +405,57 @@ main a.primary-link:hover {
 .speaker > img.photo-up {
   object-position: center 95%;
 }
+
+/* Workshop program */
+
+.program-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: none;
+  margin: 1.5rem 0 3rem;
+}
+
+.program-table thead {
+  display: none;
+}
+
+.program-table tr {
+  background: transparent;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.program-table td {
+  border: none;
+  padding: 1rem 0;
+  vertical-align: top;
+}
+
+.program-table td:first-child {
+  width: 155px;
+  padding-right: 1.5rem;
+  white-space: nowrap;
+  color: #777;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.program-table td:nth-child(2) {
+  color: #666;
+}
+
+.program-table strong {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.program-table tr:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 600px) {
+  .program-table td:first-child {
+    width: 110px;
+    padding-right: 0.75rem;
+    font-size: 0.8rem;
+  }
+}
