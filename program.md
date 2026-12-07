@@ -138,16 +138,16 @@ permalink: /program/
     <h3>Panel discussion — AI governance in practice</h3>
     <p class="session-meta">14:00 – 15:30 · Moderator: Juliette Sénéchal</p>
 
+  <div class="program-talk">
+      <p class="talk-speaker">Noé Beserman <span class="talk-affiliation">(Arcom)</span></p>
+    </div>
+    
     <div class="program-talk">
-      <p class="talk-speaker">Kristina Irion <span class="talk-affiliation">— IViR, University of Amsterdam</span></p>
+      <p class="talk-speaker">Yann Calvó López <span class="talk-affiliation">(Refine Technologies)</span></p>
     </div>
 
-    <div class="program-talk">
-      <p class="talk-speaker">Yann Calvó López <span class="talk-affiliation">— Refine Technologies</span></p>
-    </div>
-
-    <div class="program-talk">
-      <p class="talk-speaker">Noé Beserman <span class="talk-affiliation">— Arcom</span></p>
+  <div class="program-talk">
+      <p class="talk-speaker">Kristina Irion <span class="talk-affiliation">(IViR, University of Amsterdam)</span></p>
     </div>
 
     <div class="program-talk">
