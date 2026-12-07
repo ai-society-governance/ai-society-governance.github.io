@@ -1,3 +1,4 @@
+
 ---
 layout: default
 title: Program
@@ -6,85 +7,153 @@ permalink: /program/
 
 # Program
 
-<!-- The programme will be available shortly. -->
-
+<div class="program-nav">
+  <a href="#day-1">Day 1 — 21 January</a>
+  <a href="#day-2">Day 2 — 22 January</a>
+</div>
 
 ## Day 1 — Thursday 21 January 2027
+{: #day-1}
 
 | Time | Activity |
 | :--- | :--- |
 | 09:00 – 09:30 | Welcome coffee |
 | 09:30 – 09:40 | Opening remarks |
-| 09:40 – 11:20 | **Session 1 (Part 1): AI × Markets** |
+| 09:40 – 11:20 | **[Session 1 (Part I): AI × Markets](#session-1a)** |
 | 11:20 – 11:50 | Coffee break |
-| 11:50 – 12:40 | **Session 1 (Part 2): AI × Markets** |
+| 11:50 – 12:40 | **[Session 1 (Part II): AI × Markets](#session-1b)** |
 | 12:40 – 14:00 | Lunch & poster session |
-| 14:00 – 15:40 | **Session 2: AI × Liability** |
+| 14:00 – 15:40 | **[Session 2: AI × Liability](#session-2)** |
 | 15:40 – 16:10 | Coffee break |
-| 16:10 – 17:40 | **Session 3: AI × Safety** |
+| 16:10 – 17:40 | **[Session 3: AI × Safety](#session-3)** |
 {: .program-table}
 
+### Detailed program
 
-### Session 1 (Part 1): AI x Markets
+<div class="program-details">
 
-*09:40 – 11:20 · Moderator: Stefano Bosi*
+  <section class="program-session" id="session-1a">
+    <h3>Session 1 (Part I): AI × Markets</h3>
+    <p class="session-meta">09:40 – 11:20 · Chair: Stefano Bosi</p>
 
-* **Speaker 1** – *Juana Torres-Cierpe, When activity (le travail réel) becomes the starting point for analysing the Introduction of AI into the workplace*
-* **Speaker 2** – *Eduard Talamàs, The Turing Valley: How AI Capabilities Shape Labor Income*
+    <div class="program-talk">
+      <p class="talk-speaker">Juana Torres-Cierpe</p>
+      <p class="talk-title">When activity (le travail réel) becomes the starting point for analysing the introduction of AI into the workplace</p>
+    </div>
 
-### Session 1 (Part 2): AI x Markets
+    <div class="program-talk">
+      <p class="talk-speaker">Eduard Talamàs</p>
+      <p class="talk-title">The Turing Valley: How AI Capabilities Shape Labor Income</p>
+    </div>
+  </section>
 
-*11:50 – 12:40 · Moderator: Stefano Bosi*
+  <section class="program-session" id="session-1b">
+    <h3>Session 1 (Part II): AI × Markets</h3>
+    <p class="session-meta">11:50 – 12:40 · Chair: Stefano Bosi</p>
 
-* **Speaker 3** – *Patrick Wu, Algorithmic Collusion by LLM Agents: Extracting Pricing Policies and Price Representations*
+    <div class="program-talk">
+      <p class="talk-speaker">Patrick Wu</p>
+      <p class="talk-title">Algorithmic Collusion by LLM Agents: Extracting Pricing Policies and Price Representations</p>
+    </div>
+  </section>
 
-### Session 2: AI x Liability
+  <section class="program-session" id="session-2">
+    <h3>Session 2: AI × Liability</h3>
+    <p class="session-meta">14:00 – 15:40 · Chair: Olivier Bos</p>
 
-*14:00 – 15:40 · Moderator: Olivier Bos*
+    <div class="program-talk">
+      <p class="talk-speaker">Beatriz Botero Arcila</p>
+      <p class="talk-title">Taking complexity seriously: the challenge for AI liability</p>
+    </div>
 
-* **Speaker 1** – *Beatriz Botero Arcila, Taking complexity seriously: the challenge for AI liability*
-* **Speaker 2** – *Jason Hartline,* AI Suppression: E-Discovery Software and Brady
+    <div class="program-talk">
+      <p class="talk-speaker">Jason Hartline</p>
+      <p class="talk-title">AI Suppression: E-Discovery Software and Brady</p>
+    </div>
+  </section>
 
-### Session 3: AI x Safety
+  <section class="program-session" id="session-3">
+    <h3>Session 3: AI × Safety</h3>
+    <p class="session-meta">16:10 – 17:40 · Chair: Shaden Shabayek</p>
 
-*16:10 – 17:40 · Moderator: Shaden Shabayek*
+    <div class="program-talk">
+      <p class="talk-speaker">Salomé Do</p>
+      <p class="talk-title">TBA</p>
+    </div>
 
-* **Speaker 1** – *Salomé Do, TBA*
-* **Speaker 2** – *Philine Widmer, Political Cycles in AI Safety Research*
+    <div class="program-talk">
+      <p class="talk-speaker">Philine Widmer</p>
+      <p class="talk-title">Political Cycles in AI Safety Research</p>
+    </div>
+  </section>
 
-***
+</div>
 
-## Day 2 – Friday 22 January 2027
+---
 
-| Time          | Activity                                |
-| ------------- | --------------------------------------- |
-| 09:00 – 09:30 | ☕ Welcome coffee                        |
-| 09:30 – 11:10 | **Session 4 : AI x Opinions (Part I)**  |
-| 11:10 – 11:40 | ☕ Coffee break                          |
-| 11:40 – 12:30 | **Session 4 : AI x Opinions (Part II)** |
-| 12:30 – 14:00 | 🍽️ Lunch & poster session              |
-| 14:00 – 15:30 | **Panel discussion**                    |
-| 15:30 – 16:00 | ☕ Coffee break                          |
-| 16:00 – 17:00 | **Restitution**                         |
+## Day 2 — Friday 22 January 2027
+{: #day-2}
 
-### Session 4 : AI x Opinions (Part I)
+| Time | Activity |
+| :--- | :--- |
+| 09:00 – 09:30 | Welcome coffee |
+| 09:30 – 11:10 | **[Session 4 (Part I): AI × Opinions](#session-4a)** |
+| 11:10 – 11:40 | Coffee break |
+| 11:40 – 12:30 | **[Session 4 (Part II): AI × Opinions](#session-4b)** |
+| 12:30 – 14:00 | Lunch & poster session |
+| 14:00 – 15:30 | **[Panel discussion](#panel-discussion)** |
+| 15:30 – 16:00 | Coffee break |
+| 16:00 – 17:00 | **Concluding discussion** |
+{: .program-table}
 
-*09:30 – 11:10 · Moderator: Thomas Renault*
+### Detailed program
 
-* **Speaker 1** – *Tianyi Lin, How AI Aggregation Affects Knowledge*
-* **Speaker 2** – *Daniel Karell, Homogenization or Fragmentation? Social Structure and AI's Influence on Political Discourse*
+<div class="program-details">
 
-### Session 4 : AI x Opinions (Part II) 
+  <section class="program-session" id="session-4a">
+    <h3>Session 4 (Part I): AI × Opinions</h3>
+    <p class="session-meta">09:30 – 11:10 · Chair: Thomas Renault</p>
 
-*11:40 – 12:30 · Moderator: Thomas Renault*
+    <div class="program-talk">
+      <p class="talk-speaker">Tianyi Lin</p>
+      <p class="talk-title">How AI Aggregation Affects Knowledge</p>
+    </div>
 
-* **Speakers** – *Marissa Willcox & Richard Rogers, From Fact Checking to Content Moderation: Inside a Newsroom Faced with Generative AI*
+    <div class="program-talk">
+      <p class="talk-speaker">Daniel Karell</p>
+      <p class="talk-title">Homogenization or Fragmentation? Social Structure and AI’s Influence on Political Discourse</p>
+    </div>
+  </section>
 
-### Panel Discussion
+  <section class="program-session" id="session-4b">
+    <h3>Session 4 (Part II): AI × Opinions</h3>
+    <p class="session-meta">11:40 – 12:30 · Chair: Thomas Renault</p>
 
-*14:00 – 15:30 · Moderator: Juliette Sénéchal*
+    <div class="program-talk">
+      <p class="talk-speaker">Marissa Willcox &amp; Richard Rogers</p>
+      <p class="talk-title">From Fact Checking to Content Moderation: Inside a Newsroom Faced with Generative AI</p>
+    </div>
+  </section>
 
-* **Panelist 1** – Kristina Irion 
-* **Panelist 2** – *Yann Calvó López*
-* **Panelist 3** – Noé Beserman (Arcom)
-* **Panelist 4** - TBA (PEReN)
+  <section class="program-session" id="panel-discussion">
+    <h3>Panel discussion — AI governance in practice</h3>
+    <p class="session-meta">14:00 – 15:30 · Moderator: Juliette Sénéchal</p>
+
+    <div class="program-talk">
+      <p class="talk-speaker">Kristina Irion <span class="talk-affiliation">— IViR, University of Amsterdam</span></p>
+    </div>
+
+    <div class="program-talk">
+      <p class="talk-speaker">Yann Calvó López <span class="talk-affiliation">— Refine Technologies</span></p>
+    </div>
+
+    <div class="program-talk">
+      <p class="talk-speaker">Noé Beserman <span class="talk-affiliation">— Arcom</span></p>
+    </div>
+
+    <div class="program-talk">
+      <p class="talk-speaker">TBA <span class="talk-affiliation">— PEReN</span></p>
+    </div>
+  </section>
+
+</div>
