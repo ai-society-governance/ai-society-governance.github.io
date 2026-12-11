@@ -41,7 +41,7 @@ Beatriz is a law and technology scholar, with a focus on the governance of data 
 
     <details class="speaker-bio">
       <summary>Bio</summary>
-      <p>tba 
+      <p>Salomé Do is a postdoctoral researcher at medialab, Sciences Po. She holds a PhD in Language Sciences from Ecole Normale Supérieure, during which she surveyed and built supervised learning methods for computational content analysis, with a special focus on longitudinal frame analysis in the French press. Her research interests focus on the validity and reliability of using AI-labelled data for research, especially as AI errors are difficult to spot, quantify and report through confidence intervals or uncertainty estimation methods. Her current project "Error at Scale?" takes a more STS-oriented approach and aims to investigate how errors made by AI models are considered, evaluated and mitigated by both researchers using AI models and AI models producers.
       </p>
     </details>
   </div>
