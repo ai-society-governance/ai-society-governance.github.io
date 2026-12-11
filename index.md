@@ -35,7 +35,7 @@ The workshop aims to foster dialogue across disciplines and between academia, pu
   
 ## Registration
 
-Participation is free, but registration is required. If you would like to attend the workshop, <a class="primary-link" href="https://tally.so/r/Zjqp9z" target="_blank" rel="noopener">register here</a> by **January 08, 2027**. If you have any questions, please <a class="primary-link" href="mailto:ai-sg@univ-evry.fr">contact us</a>.
+Participation is free, but space is limited and registration is required. If you would like to attend the workshop, <a class="primary-link" href="https://tally.so/r/Zjqp9z" target="_blank" rel="noopener">register here</a> by **January 08, 2027**. If you have any questions, please <a class="primary-link" href="mailto:ai-sg@univ-evry.fr">contact us</a>.
 
 ## Poster session 
 
