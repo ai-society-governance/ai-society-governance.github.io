@@ -77,7 +77,7 @@ permalink: /program/
 
     <div class="program-talk">
       <p class="talk-speaker">Salomé Do <span class="talk-affiliation">(Médialab & Sciences Po)</span></p>
-      <p class="talk-title">TBA</p>
+      <p class="talk-title">The temptation of scale, the risk of error : a preliminary analysis of discussions on error and reliability in Social Sciences research articles using LLM annotations</p>
     </div>
 
     <div class="program-talk">
